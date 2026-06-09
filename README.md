@@ -23,17 +23,30 @@
 
 ## Featured Projects
 
-### AI-Powered Lead Automation
-An automation workflow built with n8n, Python, and LLMs to classify, prioritize, and manage leads automatically.
+### Authentication API
+REST API built with FastAPI, SQLite, and JWT authentication, following modern backend development practices.
 
-### FastAPI REST API
-A complete backend application featuring JWT authentication, PostgreSQL integration, validation, and API documentation.
+**Stack:** FastAPI • SQLite • JWT
 
-### Intelligent Email Processor
-An automated system that analyzes, categorizes, summarizes, and responds to emails using AI.
+### API Integration Service
+Asynchronous Python application that integrates multiple external APIs, focusing on performance and scalability.
 
-### Embedded Systems Projects
-Projects developed in C/C++ involving microcontrollers, low-level programming, and embedded applications.
+**Stack:** Python • httpx • asyncio
+
+### AI Automation CLI
+Command-line application powered by Claude/OpenAI APIs to automate real-world tasks using AI.
+
+**Stack:** Python • Claude API • Typer
+
+### Testing & Deployment Pipeline
+Production-ready backend project featuring automated testing, Docker containers, and CI/CD workflows.
+
+**Stack:** FastAPI • Pytest • Docker • GitHub Actions
+
+### n8n Integration Service
+Backend service exposing webhooks and endpoints for advanced workflow automation with n8n.
+
+**Stack:** Python • FastAPI • n8n Webhooks
 
 ---
 
