@@ -53,7 +53,7 @@ Backend service exposing webhooks and endpoints for advanced workflow automation
 ## Contact
 
 <p>
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN">
+  <a href="https://www.linkedin.com/in/issao-kamada">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 
