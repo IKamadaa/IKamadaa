@@ -13,10 +13,18 @@
 
 ---
 
+## Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,cpp" />
+</p>
+
+---
+
 ## Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,nodejs,react,git,github,docker,postgresql,linux" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,django,fastapi,nodejs,postgresql,mysql,docker" />
 </p>
 
 ---
