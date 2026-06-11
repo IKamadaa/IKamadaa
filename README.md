@@ -31,31 +31,35 @@
 
 ## Featured Projects
 
-### Authentication API
-REST API built with FastAPI, SQLite, and JWT authentication, following modern backend development practices.
+### [Authentication API](https://github.com/SEU_USUARIO/authentication-api)
+
+REST API built with FastAPI, SQLite, and JWT authentication.
 
 **Stack:** FastAPI • SQLite • JWT
 
-### API Integration Service
-Asynchronous Python application that integrates multiple external APIs, focusing on performance and scalability.
+### [API Integration Service](https://github.com/SEU_USUARIO/api-integration-service)
+
+Asynchronous Python application that integrates multiple external APIs.
 
 **Stack:** Python • httpx • asyncio
 
-### AI Automation CLI
-Command-line application powered by Claude/OpenAI APIs to automate real-world tasks using AI.
+### [AI Automation CLI](https://github.com/SEU_USUARIO/ai-automation-cli)
+
+Command-line application powered by Claude/OpenAI APIs.
 
 **Stack:** Python • Claude API • Typer
 
-### Testing & Deployment Pipeline
-Production-ready backend project featuring automated testing, Docker containers, and CI/CD workflows.
+### [Testing & Deployment Pipeline](https://github.com/SEU_USUARIO/testing-deployment-pipeline)
+
+Production-ready backend project with automated testing and CI/CD.
 
 **Stack:** FastAPI • Pytest • Docker • GitHub Actions
 
-### n8n Integration Service
-Backend service exposing webhooks and endpoints for advanced workflow automation with n8n.
+### [n8n Integration Service](https://github.com/SEU_USUARIO/n8n-integration-service)
+
+Backend service designed for workflow automation with n8n.
 
 **Stack:** Python • FastAPI • n8n Webhooks
-
 ---
 
 ## Contact
