@@ -37,7 +37,7 @@ REST API built with FastAPI, SQLite, and JWT authentication.
 
 **Stack:** FastAPI • SQLite • JWT
 
-### [API Integration Service](https://github.com/IKamadaa/api-integration-python))
+### [API Integration Service](https://github.com/IKamadaa/api-integration-python)
 
 Asynchronous Python application that integrates multiple external APIs.
 
