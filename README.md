@@ -31,31 +31,31 @@
 
 ## Featured Projects
 
-### [Authentication API](https://github.com/SEU_USUARIO/authentication-api)
+### [Authentication API](https://github.com/ikamadaa/authentication-api)
 
 REST API built with FastAPI, SQLite, and JWT authentication.
 
 **Stack:** FastAPI • SQLite • JWT
 
-### [API Integration Service](https://github.com/SEU_USUARIO/api-integration-service)
+### [API Integration Service](https://github.com/ikamadaa/api-integration-service)
 
 Asynchronous Python application that integrates multiple external APIs.
 
 **Stack:** Python • httpx • asyncio
 
-### [AI Automation CLI](https://github.com/SEU_USUARIO/ai-automation-cli)
+### [AI Automation CLI](https://github.com/ikamadaa/ai-automation-cli)
 
 Command-line application powered by Claude/OpenAI APIs.
 
 **Stack:** Python • Claude API • Typer
 
-### [Testing & Deployment Pipeline](https://github.com/SEU_USUARIO/testing-deployment-pipeline)
+### [Testing & Deployment Pipeline](https://github.com/ikamadaa/testing-deployment-pipeline)
 
 Production-ready backend project with automated testing and CI/CD.
 
 **Stack:** FastAPI • Pytest • Docker • GitHub Actions
 
-### [n8n Integration Service](https://github.com/SEU_USUARIO/n8n-integration-service)
+### [n8n Integration Service](https://github.com/ikamadaa/n8n-integration-service)
 
 Backend service designed for workflow automation with n8n.
 
